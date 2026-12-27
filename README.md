@@ -1,5 +1,7 @@
 # Hi there, we are Agentik 👋 🇮🇩
 
+**Bahasa:** **Indonesia** · [English](README.en.md)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/agentikmyid/agentikmyid/main/assets/agentik_emblem.jpg" alt="Agentik — AI API Gateway Indonesia dengan Pembayaran QRIS" width="280px" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
 </p>
@@ -44,7 +46,7 @@ Semua paket bersifat **prabayar murni via QRIS mulai Rp 5.000** tanpa auto-charg
 | :--- | :--- | :--- |
 | **Metode Pembayaran** | Kartu Kredit USD (sering ditolak 3D-Secure) | **QRIS Otomatis (GoPay, DANA, OVO, ShopeePay, Mobile Banking)** |
 | **Katalog Model** | Terkunci 1 vendor | **[8 Model Terverifikasi](https://agentik.my.id/models): Gemini 4, DeepSeek V4.1, GLM 5.3** |
-| **Skema Biaya** | Langganan flat USD / risiko tagihan pascabayar | **Prabayar Murni Mulai Rp 10.000 (Tanpa Auto-Charge)** |
+| **Skema Biaya** | Langganan flat USD / risiko tagihan pascabayar | **Prabayar Murni Mulai Rp 5.000 (Tanpa Auto-Charge)** |
 | **Protokol API** | Format terpisah per vendor | **OpenAI Chat, OpenAI Responses, & Anthropic Messages dalam 1 Key** |
 | **Kontrol Kunci** | Satu master key berisiko bocor | **[Virtual Child Key & Spend Limit](https://agentik.my.id/artikel/kontrol-api-key-mandiri-roll-key-spend-limit)** per proyek |
 
