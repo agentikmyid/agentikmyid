@@ -5,25 +5,25 @@
 </p>
 
 <p align="center">
-  <a href="https://agentik.my.id"><img src="https://img.shields.io/badge/Website-agentik.my.id-0070f3?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Website Agentik.my.id"/></a>
-  <a href="https://agentik.my.id/models"><img src="https://img.shields.io/badge/Models-8%20Verified%20AI%20Models-00A67E?style=for-the-badge" alt="Katalog 8 Model AI"/></a>
-  <a href="https://agentik.my.id/dashboard"><img src="https://img.shields.io/badge/Payment-QRIS%20Mulai%20Rp10K-E31E24?style=for-the-badge" alt="Pembayaran QRIS Instan"/></a>
-  <a href="https://agentik.my.id/status"><img src="https://img.shields.io/badge/Status-Edge%20Gateway%20Live-brightgreen?style=for-the-badge" alt="Status Uptime Agentik"/></a>
+  <a href="https://agentik.my.id?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid"><img src="https://img.shields.io/badge/Website-agentik.my.id-0070f3?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Website Agentik.my.id"/></a>
+  <a href="https://agentik.my.id/models?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid"><img src="https://img.shields.io/badge/Models-8%20Verified%20AI%20Models-00A67E?style=for-the-badge" alt="Katalog 8 Model AI"/></a>
+  <a href="https://agentik.my.id/dashboard?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid"><img src="https://img.shields.io/badge/Payment-QRIS%20Mulai%20Rp5K-E31E24?style=for-the-badge" alt="Pembayaran QRIS Instan"/></a>
+  <a href="https://agentik.my.id/status?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid"><img src="https://img.shields.io/badge/Status-Edge%20Gateway%20Live-brightgreen?style=for-the-badge" alt="Status Uptime Agentik"/></a>
 </p>
 
 ---
 
 ### 🚀 Tentang Agentik
 
-**[Agentik.my.id](https://agentik.my.id)** adalah infrastruktur **AI API Gateway & Multi-Model Proxy Indonesia** yang dirancang untuk developer, researcher, dan tech builder agar bisa mengakses model AI mutakhir tanpa kartu kredit luar negeri.
+**[Agentik.my.id](https://agentik.my.id?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid)** adalah infrastruktur **AI API Gateway & Multi-Model Proxy Indonesia** yang dirancang untuk developer, researcher, dan tech builder agar bisa mengakses model AI mutakhir tanpa kartu kredit luar negeri.
 
-Satu universal API Key (`agtk_live_...`) membuka akses ke **[8 model AI terverifikasi](https://agentik.my.id/models)** (**Gemini 4 Hydrogen/Neon, DeepSeek V4.1 Flash, dan GLM 5.3 Series**) dengan tiga protokol standar sekaligus:
+Satu universal API Key (`agtk_live_...`) membuka akses ke **[8 model AI terverifikasi](https://agentik.my.id/models?utm_source=github&utm_medium=profile&utm_campaign=agentikmyid)** (**Gemini 4 Hydrogen/Neon, DeepSeek V4.1 Flash, dan GLM 5.3 Series**) dengan tiga protokol standar sekaligus:
 
 - **OpenAI Chat Completions** (`https://api.agentik.my.id/v1/chat/completions`)
 - **OpenAI Responses API** (`https://api.agentik.my.id/v1/responses`) — langsung jalan untuk Codex CLI
 - **Anthropic Messages API** (`https://api.agentik.my.id/v1/messages`) — langsung jalan untuk Claude Code CLI
 
-Semua paket bersifat **prabayar murni via QRIS mulai Rp 10.000** tanpa auto-charge atau langganan USD.
+Semua paket bersifat **prabayar murni via QRIS mulai Rp 5.000** tanpa auto-charge atau langganan USD.
 
 ---
 
