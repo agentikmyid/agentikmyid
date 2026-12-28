@@ -34,7 +34,6 @@ All plans are **pure prepaid via QRIS starting from Rp 5,000 (~$0.30)** with zer
 | Repository | Category | Description | Link |
 | :--- | :--- | :--- | :--- |
 | 🤖 **Agentik Code (`agentik-code`)** | *AI Coding Agent CLI* | Lightweight autonomous terminal coding agent (Claude Code / OpenCode alternative) with tool calling, diff preview, 13 TUI themes, & instant model switching. | [View Repo ➔](https://github.com/agentikmyid/agentik-code/blob/main/README.en.md) |
-| 🛠️ **Agentik CLI (`agentik-cli`)** | *Developer CLI* | Zero-dependency CLI for gateway health checks, latency/TTFT benchmarks, and auto-generating configs for Cursor, Claude Code, Codex, & OpenCode. | [View Repo ➔](https://github.com/agentikmyid/agentik-cli/blob/main/README.en.md) |
 | ⚡ **AI Coding Tools Setup Guides (ID)** | *IDE & Agent Guides* | Ready-to-use configs & Indonesian guides for Cursor, Claude Code CLI, Cline, Roo Code, Codex CLI, OpenCode, and n8n via QRIS. | [View Repo ➔](https://github.com/agentikmyid/cara-pakai-claude-cursor-tanpa-kartu-kredit) |
 | 🏛️ **Financial AI Agent Architectures** | *Quantitative & Finance* | 12-chapter production blueprints & Python code for Multi-Agent Trading Systems, Bull vs Bear debate, and Financial Agentic RAG. | [View Repo ➔](https://github.com/agentikmyid/financial-ai-agent-architectures/blob/main/README.en.md) |
 
